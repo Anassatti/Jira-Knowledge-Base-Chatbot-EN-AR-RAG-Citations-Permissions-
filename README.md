@@ -25,3 +25,19 @@ CSV/XLSX import (fastest to start)
 
 Direct Jira Sync backend (secure token; webhooks for freshness)
 
+**Why not just use Jira search?**
+Chat answers vs. issue lists: The bot summarizes and cites; Jira lists require manual reading.
+
+Smarter matching: Semantic understanding, synonyms, acronyms, typos, EN/AR.
+
+Conversational refinement: “only resolved”, “filter to Vijandra”, “last 30 days”.
+
+Broader coverage: Titles, descriptions, comments, and (optionally) attachment text.
+**Architecture**
+
+<img width="592" height="288" alt="image" src="https://github.com/user-attachments/assets/b621feec-2a55-4a7b-916b-1df6e9be6228" />
+
+
+
+
+Still use Jira for JQL reports, transitions, bulk edits—Jira remains the system of record.
